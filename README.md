@@ -130,4 +130,4 @@ pwsh -File scripts/release.ps1 -Tag v1.0.1
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+PolyForm Noncommercial License 1.0.0，见 [LICENSE](LICENSE)。
